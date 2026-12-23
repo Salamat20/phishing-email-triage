@@ -1,0 +1,17 @@
+From: "Example Bank" <alerts@examplebank.test>
+Reply-To: alerts@examplebank.test
+Return-Path: <alerts@examplebank.test>
+To: salamat@example.com
+Subject: Your monthly statement is ready
+Date: Wed, 23 Dec 2026 09:00:00 -0500
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=examplebank.test; dkim=pass header.d=examplebank.test; dmarc=pass header.from=examplebank.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Salamat,
+
+Your December statement is now available. You can view it by signing in at
+https://www.examplebank.test/statements
+
+Thank you,
+Example Bank
